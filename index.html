@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>틱택토</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>노예 틱택토</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="screen active">
+        <h1>노예 틱택토</h1>
+        <div class="button-container">
+            <button id="start-game-btn">게임 시작</button>
+            <button id="show-rules-btn">게임 룰</button>
+        </div>
+    </div>
+
+    <div id="game-container" class="screen">
+        <div id="game-board-container">
+            <div id="game-board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </div>
+        <div id="status"></div>
+        <div class="controls">
+            <button id="undo-btn">무르기</button>
+            <button id="reset-btn">초기화</button>
+            <button id="back-to-menu-btn">메뉴로</button>
+        </div>
+    </div>
+
+    <div id="rules-screen" class="screen">
+        <h2>게임 룰</h2>
+        <ul>
+            <li>두 명의 플레이어가 번갈아 가며 O와 X를 둡니다.</li>
+            <li>가로, 세로, 대각선 중 한 줄을 먼저 완성하는 플레이어가 승리합니다.</li>
+            <li>모든 칸이 채워졌는데 승자가 없으면 무승부입니다.</li>
+            <li><b>무르기</b>: 마지막에 둔 수를 취소할 수 있습니다.</li>
+            <li><b>초기화</b>: 게임을 처음부터 다시 시작합니다.</li>
+        </ul>
+        <button id="back-from-rules-btn">돌아가기</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
